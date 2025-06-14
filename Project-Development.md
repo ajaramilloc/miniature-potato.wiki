@@ -26,7 +26,7 @@
 
 ## User Stories
 
-## FR01 - User Registration
+### FR01 - User Registration
 - **User Story**: As a student, I want to register with my email and password so that I can create a personal account.
 - **Acceptance Criteria**:
   - A registration form with full name, email, password, confirm password.
@@ -35,7 +35,7 @@
   - Redirects to login or dashboard after success.
 - **Priority**: High
 
-## FR02 - User Login
+### FR02 - User Login
 - **User Story**: As a student, I want to log in securely so that I can access my personalized dashboard.
 - **Acceptance Criteria**:
   - Login form with email and password.
@@ -44,7 +44,7 @@
   - Includes "Remember me" and "Forgot password" features.
 - **Priority**: High
 
-## FR03 - Rate Professors
+### FR03 - Rate Professors
 - **User Story**: As a student, I want to rate professors and leave comments so that others can benefit from my feedback.
 - **Acceptance Criteria**:
   - Search for and select professors.
@@ -53,14 +53,14 @@
   - Ratings linked to user account.
 - **Priority**: High
 
-## FR04 - Rate Courses
+### FR04 - Rate Courses
 - **User Story**: As a student, I want to rate courses I’ve taken so that future students can make informed decisions.
 - **Acceptance Criteria**:
   - Rate courses with optional metrics (difficulty, usefulness, workload).
   - Comment section included.
 - **Priority**: High
 
-## FR05 - Create Semester Plan
+### FR05 - Create Semester Plan
 - **User Story**: As a student, I want to select courses for my next semester so that I can plan ahead.
 - **Acceptance Criteria**:
   - Browse available courses.
@@ -68,7 +68,7 @@
   - Prevent duplicates or conflicts.
 - **Priority**: High
 
-## FR06 - Build Weekly Schedule
+### FR06 - Build Weekly Schedule
 - **User Story**: As a student, I want to drag and drop courses into a weekly schedule so that I can organize my time.
 - **Acceptance Criteria**:
   - Grid-based weekly view.
@@ -76,14 +76,14 @@
   - Visual warnings for overlaps.
 - **Priority**: High
 
-## FR07 - Share Schedule
+### FR07 - Share Schedule
 - **User Story**: As a student, I want to share my semester schedule via a link or code so that I can coordinate with friends.
 - **Acceptance Criteria**:
   - Generates public/private shareable URL or code.
   - Read-only view for shared version.
 - **Priority**: Medium
 
-## FR08 - Upload Study Materials
+### FR08 - Upload Study Materials
 - **User Story**: As a student, I want to upload study materials so that others can benefit and I can store resources.
 - **Acceptance Criteria**:
   - Supports PDF, DOCX, PPT, images.
@@ -91,21 +91,21 @@
   - Visibility options (public/private).
 - **Priority**: Medium
 
-## FR09 - Search Materials by Course
+### FR09 - Search Materials by Course
 - **User Story**: As a student, I want to search for study materials by course so that I can find relevant content easily.
 - **Acceptance Criteria**:
   - Search bar and filter system.
   - Results display file type, uploader info.
 - **Priority**: Medium
 
-## FR10 - Comment on Ratings
+### FR10 - Comment on Ratings
 - **User Story**: As a student, I want to comment on others' ratings so that I can discuss and provide further insights.
 - **Acceptance Criteria**:
   - Threaded comment system.
   - Like, reply, report options.
 - **Priority**: Low
 
-## FR11 - View Professor Statistics
+### FR11 - View Professor Statistics
 - **User Story**: As a student, I want to view statistics on professors so that I can compare them based on data.
 - **Acceptance Criteria**:
   - Show averages and historical rating trends.
@@ -113,55 +113,55 @@
   - Include visual graphs.
 - **Priority**: Medium
 
-## FR12 - Recommendation System
+### FR12 - Recommendation System
 - **User Story**: As a student, I want the app to recommend professors or courses so that I can explore useful options.
 - **Acceptance Criteria**:
   - Recommendations based on user activity or popularity.
   - Shows reason for each suggestion.
 - **Priority**: Low
 
-## FR13 - View Course or Professor Profile
+### FR13 - View Course or Professor Profile
 - **User Story**: As a student, I want to see detailed profiles of professors and courses so that I can learn more before enrolling.
 - **Acceptance Criteria**:
   - Profile includes bio, average ratings, reviews, uploaded materials.
 - **Priority**: High
 
-## FR14 - Report Inappropriate Content
+### FR14 - Report Inappropriate Content
 - **User Story**: As a student, I want to report inappropriate content so that the platform remains safe and clean.
 - **Acceptance Criteria**:
   - “Report” button on comments, reviews, and materials.
   - Sends alert to admin dashboard.
 - **Priority**: High
 
-## FR15 - Follow Courses
+### FR15 - Follow Courses
 - **User Story**: As a student, I want to follow courses so that I get updates about new materials or changes.
 - **Acceptance Criteria**:
   - Follow/unfollow button.
   - Notification when new content is posted.
 - **Priority**: Low
 
-## FR16 - Export Schedule
+### FR16 - Export Schedule
 - **User Story**: As a student, I want to export my schedule so that I can print it or sync it with my calendar.
 - **Acceptance Criteria**:
   - Export as PDF or iCal.
   - Sync with Google Calendar.
 - **Priority**: Medium
 
-## FR17 - Admin Panel
+### FR17 - Admin Panel
 - **User Story**: As an admin, I want to manage users and content so that I can ensure the community remains moderated.
 - **Acceptance Criteria**:
   - Admin dashboard with user/content management.
   - View reports, delete content, block users.
 - **Priority**: High
 
-## FR18 - View Semester History
+### FR18 - View Semester History
 - **User Story**: As a student, I want to view my past semester plans so that I can reflect or reuse my schedules.
 - **Acceptance Criteria**:
   - Archived list of past schedules.
   - Option to copy or duplicate to new semester.
 - **Priority**: Low
 
-## FR19 - Advanced Filtering
+### FR19 - Advanced Filtering
 - **User Story**: As a student, I want to filter professors and courses based on attributes so that I can narrow my choices.
 - **Acceptance Criteria**:
   - Filter by department, rating, workload, semester.
